@@ -1,0 +1,3 @@
+include:
+  - board: rtl8762g_evb  # (Replace this if Keychron's documentation specifies a different base board)
+    shield: keychron_q6_ultra # (Replace with the exact folder name from Step 4)
